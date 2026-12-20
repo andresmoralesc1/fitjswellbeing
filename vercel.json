@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/catalogo",
+      "destination": "https://gatocolectivo.com/fitjswellbeing/catalogo"
+    },
+    {
+      "source": "/historia",
+      "destination": "https://gatocolectivo.com/fitjswellbeing/historia"
+    },
+    {
+      "source": "/contacto",
+      "destination": "https://gatocolectivo.com/fitjswellbeing/contacto"
+    }
+  ]
+}
